@@ -1,0 +1,15 @@
+AbixApuri toimii Firefox- ja Chrome-selaimessa joko [https://addons.mozilla.org/fi/firefox/addon/greasemonkey/ Greasemonkey] tai [https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo TamperMonkey]-laajennuksen avulla.
+
+= Asentaminen Firefox-selaimeen =
+
+# Lataa [https://addons.mozilla.org/fi/firefox/addon/greasemonkey/ Greasemonkey]-lisäosa, jollei sinulla ole jo sitä
+## Mozilla-lisäosat sivulla paina ''Lisää Firefoxiin''
+## Paina varmistusikkunasta (osoiterivin alapuolella) ''Lisää''
+## Käynnistä selain uudelleen
+# Lataa [https://klo33.github.io/abixapuri/src/AbiApuri-skripti.user.js AbixApuri] vierailemalla osoitteessa [https://klo33.github.io/abixapuri/src/AbiApuri-skripti.user.js]
+## Klikkaa linkkiä
+## Ikkunan auettua odota pari sekuntia ja paina ''Asenna''
+# Mene [https://oma.abitti.fi/ YTL:n oma.abitti.fi]-palveluun normaalisti. Ruudun yläosan pitäisi olla vihreä Apurin latautumisen merkiksi.
+
+= Asentaminen Chromeen =
+
