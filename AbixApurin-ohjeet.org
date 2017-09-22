@@ -1,0 +1,23 @@
+Tämä on AbixApurin ohjesivusto, jonne on koottu käyttöohjeita AbixApurin käyttöön
+
+*** Aiheet
+
+** Aloitus
++ [[asennus][Asennus]]
++ [[addon][Selainlisäosa]]
++ [[Bittiniilo]] ja [[poistaminen]]
+
+** Käyttö
++ [[Kuvan liittäminen kokeeseen]]
++ [[Ulkopuoliset linkit]]
++ [[Tehtävän tuominen toisesta kokeesta]]
++ [[Tehtävien uudelleen järjestäminen kokeessa]]
+
+** Ongelmatilanteet käytössä
++ [[Liitettäessä tekstiä tekstivälit ovat liian suuret]]
+
+** Tekniset lisätiedot
++ [[ongelmat][Tunnetut ongelmatilanteet]]
++ [[Versiohistoria]]
+
+
