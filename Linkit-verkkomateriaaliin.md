@@ -2,7 +2,9 @@
 
 ### Miksi AbixApuri näyttää varoituksen _Tehtävänannossasi vaikuttaa olevan linkki verkkomateriaaliin_
 
-Jos varoitus _Tehtävänannossasi vaikuttaa olevan linkki verkkomateriaaliin_ näytetään, jokin materiaali, joka on tehtävänannossa **ei tule toimimaan kokeessa, vaikka näyttää toimivan esikatselussa**.
+Jos varoitus _Tehtävänannossasi vaikuttaa olevan linkki verkkomateriaaliin_ näytetään, jokin materiaali, joka on tehtävänannossa, **ei tule toimimaan kokeessa, vaikka se näyttää toimivan esikatselussa**.
+
+Olet todennäköisesti liittänyt kuvan tehtävänantoon verkkosivulta **Chrome**-selaimella. Firefoxilla vastaavaa ongelmaa ei ole esiintynyt leikepöytää käytettäessä.
 
 ### Miten korjaan tilanteen?
 
